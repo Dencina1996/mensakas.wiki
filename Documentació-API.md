@@ -1,16 +1,16 @@
 ### API Customers
 | Endpoint | IN (GET o POST+JSON) | OUT (JSON) |
 | --- | --- | --- |
-| /api/users/customers/all | List all *new or modified* files |
-| /api/users/customers/id={id} | Show file differences that **haven't been** staged |
-| /api/users/customers/search={params} | Show file differences that **haven't been** staged |
-| /api/users/customers/closeto={id} | Show file differences that **haven't been** staged |
+| /api/users/customers/all |  |  |
+| /api/users/customers/id={id} | id: id del customer |  |
+| /api/users/customers/search={params} | params: parametres a buscar |  |
+| /api/users/customers/closeto={id} | id: id del customer |  |
 
 ### API Riders
 | Endpoint | IN (GET o POST+JSON) | OUT (JSON) |
 | --- | --- | --- |
-| /api/users/riders/all | Show file differences that **haven't been** staged |
-| /api/users/riders/id={id} | Show file differences that **haven't been** staged |
-| /api/users/riders/search={params} | Show file differences that **haven't been** staged |
-| /api/users/riders/active | Show file differences that **haven't been** staged |
-| /api/users/riders/deliveries/{id} | Show file differences that **haven't been** staged |
+| /api/users/riders/all |  |  |
+| /api/users/riders/id={id} | id: id del rider |  |
+| /api/users/riders/search={params} | params: parametres a buscar |  |
+| /api/users/riders/active | active: estat del rider es true |  |
+| /api/users/riders/deliveries/{id} | id: id del rider |  |
