@@ -9,8 +9,8 @@
 ### API Riders
 | Endpoint | IN (GET o POST+JSON) | OUT (JSON) |
 | --- | --- | --- |
-| /api/users/riders/all |  |  |
-| /api/users/riders/id={id} | id: id del rider |  |
-| /api/users/riders/search={params} | params: parametres a buscar |  |
-| /api/users/riders/active | active: estat del rider es true |  |
-| /api/users/riders/deliveries/{id} | id: id del rider |  |
+| /api/users/riders/all |  | id: id de l'usuari, first_name: nom, last_name: cognom, active: estat, username: usuari, phone: telefon movil, latitude: latitut del rider, longitude: longitud del rider, accuracy: precisió, speed: velocitat |
+| /api/users/riders/id={id} | id: id del rider | id: id de l'usuari, first_name: nom, last_name: cognom, active: estat, username: usuari, phone: telefon movil, latitude: latitut del rider, longitude: longitud del rider, accuracy: precisió, speed: velocitat |
+| /api/users/riders/search={params} | params: parametres a buscar | id: id de l'usuari, first_name: nom, last_name: cognom, active: estat, username: usuari, phone: telefon movil, latitude: latitut del rider, longitude: longitud del rider, accuracy: precisió, speed: velocitat |
+| /api/users/riders/active | active: estat del rider es true | id: id de l'usuari, first_name: nom, last_name: cognom, active: estat actiu, username: usuari, phone: telefon movil, latitude: latitut del rider, longitude: longitud del rider, accuracy: precisió, speed: velocitat |
+| /api/users/riders/deliveries/{id} | id: id del rider | id: id de l'usuari, first_name: nom, last_name: cognom, active: estat, username: usuari, phone: telefon movil, latitude: latitut del rider, longitude: longitud del rider, accuracy: precisió, speed: velocitat |
